@@ -29,8 +29,7 @@ This project is a Flask web application that displays your top 10 favorite movie
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/username/python-bootcamp.git
-cd python-bootcamp
+git clone https://github.com/karimi-zahra/favorite-movies-web-app/
 ```
 2.Create a virtual environment and install dependencies
 ```
